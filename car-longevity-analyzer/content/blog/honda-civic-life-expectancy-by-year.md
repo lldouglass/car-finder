@@ -12,7 +12,7 @@ If you are shopping for a used Honda Civic and want to know exactly how long a s
 
 We analyzed NHTSA complaint data, owner reports, and mechanical failure patterns to create this year-by-year guide. Whether you are looking at a 2006 Honda Civic, a 2011 model, or anything in between, here is what you can realistically expect.
 
-For a broader look at Honda Civic reliability across all generations, check out our detailed guide on [how many miles a Honda Civic will last](/blog/how-many-miles-will-a-honda-civic-last).
+For the Civic next to every other model we track, see our [Honda Civic reliability report](/reliability/honda/civic).
 
 ## Quick Reference: Honda Civic Life Expectancy by Year
 

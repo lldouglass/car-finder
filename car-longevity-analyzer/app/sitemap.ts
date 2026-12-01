@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { getAllPosts } from '@/lib/blog';
+import { getAllModelEntries, isIndexableModel, modelPagePath } from '@/lib/model-pages';
 
 const BASE_URL = 'https://www.carlifespancheck.com';
 
@@ -12,6 +13,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }));
+
+  const modelEntries = getAllModelEntries()
+    .filter(isIndexableModel)
+    .map((v) => ({
+      url: `${BASE_URL}${modelPagePath(v.make, v.model)}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
 
   return [
     {
@@ -74,6 +83,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly',
       priority: 0.3,
     },
+    {
+      url: `${BASE_URL}/reliability`,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
     ...blogEntries,
+    ...modelEntries,
   ];
 }

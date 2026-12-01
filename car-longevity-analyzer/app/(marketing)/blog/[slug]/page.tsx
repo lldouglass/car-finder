@@ -5,6 +5,7 @@ import { BlogBuyerPassBottomCard, BlogBuyerPassTopBanner, BlogInlineCheckCta } f
 import { getPostBySlug, getAllSlugs, getAllPosts } from '@/lib/blog';
 import { resolveVehicleFromText } from '@/lib/blog-vehicle';
 import { splitArticleHtml } from '@/lib/split-article-html';
+import { getModelEntry, modelPagePath, toSlug } from '@/lib/model-pages';
 import type { Metadata } from 'next';
 
 interface Props {
@@ -68,6 +69,7 @@ export default async function BlogPostPage({ params }: Props) {
 
   const readTime = estimateReadTime(post.content);
   const vehicle = resolveVehicleFromText(`${post.title} ${slug}`);
+  const modelEntry = vehicle ? getModelEntry(toSlug(vehicle.make), toSlug(vehicle.model)) : null;
   const [articleFirstHalf, articleSecondHalf] = splitArticleHtml(post.content);
   const allPosts = getAllPosts().filter((p) => p.slug !== slug);
   const relatedPosts = allPosts
@@ -164,6 +166,17 @@ export default async function BlogPostPage({ params }: Props) {
               <span className="hidden sm:inline">{post.author}</span>
             </div>
           </header>
+
+          {modelEntry && (
+            <p className="mb-8 text-sm">
+              <Link
+                href={modelPagePath(modelEntry.make, modelEntry.model)}
+                className="font-medium text-blue-700 hover:underline dark:text-blue-400"
+              >
+                {modelEntry.make} {modelEntry.model} at a glance: lifespan, years to avoid and common problems →
+              </Link>
+            </p>
+          )}
 
           <article
             className="blog-article max-w-none"

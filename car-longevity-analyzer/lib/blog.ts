@@ -11,6 +11,13 @@ const EXCLUDED_SLUGS = new Set([
   'how-long-does-a-subaru-outback-last',
   'subaru-outback-lifespan-review',
   'how-long-does-mazda-cx5-last-reliability',
+  'highest-mileage-cars-still-running',
+  'worst-used-cars-to-buy',
+  'when-to-sell-your-car-vs-repair',
+  'suv-vs-sedan-reliability-comparison',
+  'honda-civic-lifespan-how-many-miles',
+  'how-many-miles-will-a-honda-civic-last',
+  'most-reliable-pickup-trucks-2026',
 ]);
 
 export interface BlogPost {

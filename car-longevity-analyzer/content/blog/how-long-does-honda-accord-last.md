@@ -9,7 +9,7 @@ featured: false
 
 # How Long Does a Honda Accord Last? The Complete Generation Guide
 
-For a cleaner Honda decision, combine this with the [Used Car Reliability Hub](/blog/used-car-reliability-hub-2026), [Honda Civic lifespan guide](/blog/how-many-miles-will-a-honda-civic-last), and the [inspection checklist](/blog/used-car-inspection-checklist).
+For a cleaner Honda decision, combine this with the [Used Car Reliability Hub](/blog/used-car-reliability-hub-2026), [Honda Civic lifespan guide](/blog/honda-civic-life-expectancy-by-year), and the [inspection checklist](/blog/used-car-inspection-checklist).
 
 
 Based on NHTSA complaint data and long-term owner reports, Honda Accords are among the most common cars seen only for routine maintenance, which is exactly what you want to hear about a car. When they show up for major repairs, it's usually around 200,000+ miles, and even then it's often wear items rather than catastrophic failures.
@@ -395,7 +395,7 @@ A well-chosen Honda Accord isn't just transportation; it's a 200,000-mile invest
 
 ## Related Honda Lifespan Guides
 
-- [How Many Miles Will a Honda Civic Last](/blog/how-many-miles-will-a-honda-civic-last)
+- [How Many Miles Will a Honda Civic Last](/blog/honda-civic-life-expectancy-by-year)
 - [Most Reliable Used Cars Under $12k](/blog/most-reliable-used-cars-under-12000-2026)
 - [Car Life Expectancy by Brand](/blog/car-life-expectancy-by-brand)
 - [Used Car Inspection Checklist](/blog/used-car-inspection-checklist)
