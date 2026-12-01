@@ -16,6 +16,7 @@ import {
   modelPagePath,
   scoreLabel,
   toSlug,
+  withArticle,
 } from '@/lib/model-pages';
 
 const BASE_URL = 'https://www.carlifespancheck.com';
@@ -37,8 +38,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const name = `${entry.make} ${entry.model}`;
   const miles = entry.expectedLifespanMiles.toLocaleString('en-US');
-  const title = `How Long Does a ${name} Last? Lifespan, Years to Avoid & Problems`;
-  const description = `A ${name} typically lasts about ${miles} miles (${lifespanYears(entry.expectedLifespanMiles)} years). See its reliability score, model years to avoid, common problems and repair costs, then check your exact year free.`;
+  const title = entry.knownIssues?.length
+    ? `${name} Reliability: Lifespan, Years to Avoid & Common Problems`
+    : `${name} Reliability: Lifespan and Years to Avoid`;
+  const lifespan = `${withArticle(name)} typically lasts about ${miles} miles (${lifespanYears(entry.expectedLifespanMiles)} years)`;
+  const description = entry.knownIssues?.length
+    ? `${lifespan[0].toUpperCase()}${lifespan.slice(1)}. See its reliability score, model years to avoid, common problems and repair costs, then check your exact year free.`
+    : `${lifespan[0].toUpperCase()}${lifespan.slice(1)}. See its reliability score and model years to avoid, then check your exact year free.`;
   const path = modelPagePath(entry.make, entry.model);
 
   return {
@@ -109,12 +115,12 @@ export default async function ModelReliabilityPage({ params }: Props) {
 
   const faqs = [
     {
-      q: `How many miles will a ${name} last?`,
+      q: `How many miles will ${withArticle(name)} last?`,
       a: `A well-maintained ${name} typically lasts about ${miles.toLocaleString('en-US')} miles. Many go further with regular oil changes, fluid services and fixing small problems early.`,
     },
     {
-      q: `How many years does a ${name} last?`,
-      a: `At an average of ${AVG_MILES_PER_YEAR.toLocaleString('en-US')} miles a year, a ${name} lasts roughly ${years} years. Drive less and it lasts more years; drive more and it lasts fewer.`,
+      q: `How many years does ${withArticle(name)} last?`,
+      a: `At an average of ${AVG_MILES_PER_YEAR.toLocaleString('en-US')} miles a year, ${withArticle(name)} lasts roughly ${years} years. Drive less and it lasts more years; drive more and it lasts fewer.`,
     },
     {
       q: `What ${name} years should I avoid?`,
@@ -167,10 +173,10 @@ export default async function ModelReliabilityPage({ params }: Props) {
 
         <main className="max-w-3xl mx-auto px-4 py-8 sm:py-12">
           <h1 className="text-3xl sm:text-4xl font-bold tracking-tight leading-tight mb-4">
-            How Long Does a {name} Last?
+            {name} Reliability and Lifespan
           </h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            A {name} typically lasts about <strong>{miles.toLocaleString('en-US')} miles</strong>, or roughly{' '}
+            {withArticle(name)[0].toUpperCase() + withArticle(name).slice(1)} typically lasts about <strong>{miles.toLocaleString('en-US')} miles</strong>, or roughly{' '}
             <strong>{years} years</strong> at {AVG_MILES_PER_YEAR.toLocaleString('en-US')} miles a year. Its reliability
             score is {entry.baseScore.toFixed(1)}/10, {scoreVsAll}.
           </p>
@@ -324,8 +330,8 @@ export default async function ModelReliabilityPage({ params }: Props) {
           )}
 
           <p className="mt-10 text-xs text-muted-foreground">
-            Lifespan and scores come from our reliability database, built from NHTSA complaint and recall records and
-            real-world vehicle survival data. Individual cars vary with maintenance, climate and how they are driven.
+            Lifespan figures are calibrated to real-world vehicle survival data. Scores, years to avoid and problems draw on
+            NHTSA complaint and recall records. Individual cars vary with maintenance, climate and how they are driven.
           </p>
         </main>
       </div>

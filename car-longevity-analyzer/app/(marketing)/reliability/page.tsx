@@ -4,7 +4,7 @@ import { SiteFooter } from '@/components/marketing/site-footer';
 import { getAllMakes, getMakeEntries, modelPagePath, toSlug } from '@/lib/model-pages';
 
 export const metadata: Metadata = {
-  title: 'How Long Does Every Car Last? Reliability by Make and Model | Car Lifespan Check',
+  title: 'Car Reliability by Make and Model: Lifespan and Years to Avoid | Car Lifespan Check',
   description:
     'Expected lifespan in miles and years, reliability scores, model years to avoid and common problems for 400+ car models from 45 brands.',
   alternates: { canonical: '/reliability' },
@@ -17,7 +17,7 @@ export default function ReliabilityIndexPage() {
     <>
       <div className="min-h-screen bg-zinc-50 dark:bg-zinc-950">
         <main className="max-w-5xl mx-auto px-4 py-10 sm:py-14">
-          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">How long does every car last?</h1>
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">Car reliability by make and model</h1>
           <p className="mt-4 max-w-3xl text-lg text-muted-foreground">
             Pick a model to see its expected lifespan, reliability score, model years to avoid and common problems.
           </p>
@@ -44,7 +44,7 @@ export default function ReliabilityIndexPage() {
                     {models.map((v) => (
                       <li key={v.model}>
                         <Link href={modelPagePath(v.make, v.model)} className="text-blue-700 hover:underline dark:text-blue-400">
-                          How long does a {v.make} {v.model} last?
+                          {v.make} {v.model} reliability
                         </Link>
                       </li>
                     ))}

@@ -64,4 +64,9 @@ export function scoreLabel(score: number): string {
     return 'Poor';
 }
 
+/** "a Honda" / "an Acura" */
+export function withArticle(name: string): string {
+    return /^[aeiou]/i.test(name) ? `an ${name}` : `a ${name}`;
+}
+
 export { AVG_MILES_PER_YEAR };
