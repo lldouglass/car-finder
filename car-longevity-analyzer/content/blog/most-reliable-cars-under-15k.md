@@ -69,7 +69,7 @@ Use this handoff if you are deciding between $12k and $15k options:
 
 If your shortlist mixes Japanese and German options in the same price band, run this before final offer:
 - [German vs Japanese car reliability in 2026](/blog/german-vs-japanese-car-reliability)
-- [How many miles will a Honda Civic last?](/blog/how-many-miles-will-a-honda-civic-last)
+- [How many miles will a Honda Civic last?](/blog/honda-civic-life-expectancy-by-year)
 - [Fix or sell car in 2026?](/blog/when-to-sell-car-vs-repair-decision-guide)
 
 This catches cases where a lower upfront listing price hides a much higher 2-year ownership cost.
@@ -112,7 +112,7 @@ The tenth-generation Civic combines reliability with more engaging driving dynam
 - CVT transmission shows good durability
 - Honda's reputation for 200,000+ mile longevity
 
-For deeper year-by-year data before you buy, see our [Honda Civic lifespan guide for 2026 buyers](/blog/how-many-miles-will-a-honda-civic-last).
+For deeper year-by-year data before you buy, see our [Honda Civic lifespan guide for 2026 buyers](/blog/honda-civic-life-expectancy-by-year).
 
 ### 3. Mazda3 Sedan (2017-2019) — $11,500-$13,500
 

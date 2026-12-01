@@ -17,7 +17,7 @@ If your top priority is lower long-term ownership risk, Japanese models still wi
 
 Before choosing, run these support guides:
 - [Most Reliable Cars Under $15k in 2026](/blog/most-reliable-cars-under-15k)
-- [How Many Miles Will a Honda Civic Last?](/blog/how-many-miles-will-a-honda-civic-last)
+- [How Many Miles Will a Honda Civic Last?](/blog/honda-civic-life-expectancy-by-year)
 - [Used Car Inspection Checklist](/blog/used-car-inspection-checklist)
 - [Fix or Sell Car in 2026? Decision Guide](/blog/when-to-sell-car-vs-repair-decision-guide)
 

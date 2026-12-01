@@ -28,7 +28,7 @@ Use this with related pages while you decide:
 ## If your repair quote landed today, do this first
 
 1. Verify real replacement options in your budget with [Most Reliable Cars Under $15k in 2026](/blog/most-reliable-cars-under-15k).
-2. If your fallback is a compact sedan, benchmark expected lifespan on [How Many Miles Will a Honda Civic Last?](/blog/how-many-miles-will-a-honda-civic-last).
+2. If your fallback is a compact sedan, benchmark expected lifespan on [How Many Miles Will a Honda Civic Last?](/blog/honda-civic-life-expectancy-by-year).
 3. If you are cross-shopping domestic options, compare [Ford vs Chevy reliability](/blog/ford-vs-chevy-reliability-comparison) before you commit.
 
 This keeps the decision grounded in replacement quality, not just the emotional pain of one big repair bill.
